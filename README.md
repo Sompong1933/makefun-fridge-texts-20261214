@@ -8,9 +8,9 @@
 
 Bounty: https://make.fun/bounty/u-jackxyz72-the-fridge-texts-at-3am-9738c6be
 
-A short program that writes one line (at most 160 characters) to `/output/entry.txt`: the text message a fridge would send its owner at 3am — dry, slightly needy, and oddly observant about the shredded-cheese incident it witnessed in its own light.
+A short program that writes one line (at most 160 characters) to `/output/entry.txt`: the text message a fridge would send its owner at 3am about sweating butter and an emotionally adopted dumpling.
 
-> u up? last night u stood in my light eating shredded cheese by the handful like a raccoon with a mortgage. i saved u the cold drawer. come back
+> u up? u left my door cracked and the butter is sweating through its foil pajamas. i labeled ur last dumpling 'do not emotionally adopt'. come claim it, coward
 
 ## Run it
 
